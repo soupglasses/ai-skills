@@ -1,6 +1,6 @@
 ---
 name: modern-code
-description: Write Python, Go, Kotlin, or Kubernetes manifests in the idiom of the version a project declares, using newer forms in place of the older ones a model writes by habit. Use when writing or changing code or manifests in one of these.
+description: Write Python, Go, Kotlin, Swift, or Kubernetes manifests in the idiom of the version a project declares, using newer forms in place of the older ones a model writes by habit. Use when writing or changing code or manifests in one of these.
 ---
 
 # Modern code
@@ -8,7 +8,7 @@ description: Write Python, Go, Kotlin, or Kubernetes manifests in the idiom of t
 Models write in the style of the older code they were trained on, and a general instruction
 to use the newest idioms is often ignored. So this skill works in two passes: write with the
 forms each reference lists, then run the language's modernizer over the result. References:
-[python.md](python.md), [go.md](go.md), [kotlin.md](kotlin.md),
+[python.md](python.md), [go.md](go.md), [kotlin.md](kotlin.md), [swift.md](swift.md),
 [kubernetes.md](kubernetes.md).
 
 1. **Open the reference** and find the project's declared version the way its **Declared
