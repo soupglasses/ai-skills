@@ -46,8 +46,8 @@ This conversation is private. Code, commits, documents, and messages are artifac
   task. Leave code outside it as it is, with no refactor, rename, reformatting, or added
   comments, docstrings, annotations, logging, or checks.
 - Follow the project's conventions. In the code you write, prefer the newer language and
-  library features the declared version allows. For Python, Go, Kotlin, or Kubernetes
-  manifests, load `modern-code`.
+  library features the declared version allows. Before writing code or manifests in a
+  language `modern-code` covers, load it.
 - Format your changes with the project's formatter. Leave out what it changes on lines you
   did not touch.
 - Name things with the upstream or project term, or the word I have been using.
