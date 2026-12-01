@@ -8,7 +8,9 @@ to any change to the production code, without verifying correct behavior" (`eagl
 *Check:* would it pass after a behaviour-preserving refactor, and fail if the behaviour were
 wrong? *Repair:* assert the outcome through the interface users call: "Test state, not
 interactions" (`kuefler`). Keep an interaction assertion where the interaction is the
-contract.
+contract. The same failure takes other forms: an assertion in a deployment script, a
+verification script, or a README table that repeats configuration values. Each one has to
+be updated by hand whenever the configuration changes.
 
 **4.2 Oracle from the implementation.** Expected values come from what the code does, so the
 test approves its mistakes. *Check:* did each expected value come from the requirement?
