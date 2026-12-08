@@ -17,6 +17,7 @@ five_resets_at=\(.rate_limits.five_hour.resets_at // "")
 week_pct=\(.rate_limits.seven_day.used_percentage // "")
 week_resets_at=\(.rate_limits.seven_day.resets_at // "")
 ctx_pct=\(.context_window.used_percentage // "")
+ctx_tokens=\(.context_window.current_usage | if . then .input_tokens + .cache_creation_input_tokens + .cache_read_input_tokens else "" end)
 ctx_size=\(.context_window.context_window_size // "")
 cache_hit=\(.prompt_cache.hit_ratio // "")
 cache_warm=\(.prompt_cache.warm // false)
@@ -139,8 +140,8 @@ if [[ -n $week_pct ]]; then
 fi
 
 # Tokens, red at the auto-compaction point.
-if [[ -n $ctx_pct && -n $ctx_size ]]; then
-  tokens=$(calc "printf \"%.0f\", $ctx_pct / 100 * $ctx_size")
+if [[ -n $ctx_tokens && -n $compact_at ]]; then
+  tokens=$ctx_tokens
   if ((tokens >= 1000000)); then
     ctx_str=$(calc "printf \"%.1fm\", $tokens / 1000000")
   else
