@@ -13,6 +13,9 @@
 - **Format:** `swift format -i` when there is a `.swift-format`, SwiftFormat (a different
   tool) when there is a `.swiftformat`, otherwise the surrounding style
 - **Modernize:** none for most forms. Compiler deprecation warnings name the replacement.
+  `swiftformat --lint --swift-version X.Y --rules swiftTestingTestCaseNames,redundantSwiftTestingSuite`
+  on the test directories reports older Swift Testing forms, whichever tool formats the
+  project (SwiftFormat 0.60, names from Swift 6.2). Without `--lint` it rewrites them.
   `swift build -Xswiftc -enable-upcoming-feature -Xswiftc ExistentialAny:migrate` reports
   missing `any` (from 6.2). `swift package migrate` rewrites the whole target and its
   manifest, so run it only when asked.
