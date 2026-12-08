@@ -70,9 +70,12 @@ This conversation is private. Code, commits, documents, and messages are artifac
 
 ## Verification
 
-- A test earns its place by checking behaviour a user relies on, through the interface they
-  call, against the real thing instead of a stub. It survives a refactor. A fixed bug gets
-  a test for that failure.
+- A test, assertion, or verification script earns its place by checking behaviour a user
+  relies on, through the interface they call, against the real thing instead of a stub. It
+  survives a refactor. A fixed bug gets a test for that failure.
+- Leave out a check whose expected values are copied from the code or configuration it
+  checks, because it fails on every intended change. Leave the health of a running service
+  to the project's monitoring.
 - Finish a batch of related edits, then run the checks scoped to the task at hand, not the
   full suite. See the result work before you say it does.
 - End with the state of the work, leading with what needs my decision: what passed, what
@@ -127,6 +130,7 @@ this session reports it, without vendor or harness prefix: Claude Fable 5.2 give
 
 - Before writing a commit message, pull request, issue, or review comment, or merging a
   pull request, load `commit-and-pr`. A project's own convention comes first.
-- In documentation, give what the reader needs to act, once, in full sentences. State what
-  stays true: versions, current status, and history belong to the files that own them.
+- In documentation, give what the reader needs to act and cannot read from the code or
+  configuration, once, in full sentences. State what stays true: values, versions, current
+  status, and history belong to the files that own them.
 - Put unfinished work in an issue. Use ASCII punctuation in files, with no em dashes.
